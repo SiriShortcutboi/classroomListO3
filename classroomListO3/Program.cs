@@ -5,21 +5,23 @@ public class Program
 	public static void Main()
 	{
 		Console.WriteLine("Hello World");
-	}
+	} //fixing this a little bit incase future me needs 
+    // to use it. for the student class pretty sure look at 
+    // the bottom not the comment block down there
 }
 
 public class Student
 {
-    string Name 
-    string Grade
+    string Name;
+    string Grade;
 }
 
-Define the following properties: Name, Grade
+// Define the following properties: Name, Grade;
 
-public static string Student()
+/* public static string Student()
     {
         
-    }
+    } */
 
     public class Studentbruh //new class gets curly braces, no activating ()
 {
